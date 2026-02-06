@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urbanest — Modern Real Estate</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+<div class="nav-container">
+<div class="logo">Urbanest</div>
+<div class="nav-links">
+<a href="#" class="active">Buy</a>
+<a href="#">Rent</a>
+<a href="#">Sell</a>
+<a href="#">Agents</a>
+</div>
+<div class="nav-actions">
+<button class="btn btn-secondary">Sign In</button>
+<button class="btn btn-primary">List Property</button>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1 class="hero-title">Find Your<br>Dream Home</h1>
+<p class="hero-subtitle">Browse 10,000+ properties in prime locations</p>
+<div class="hero-search">
+<input type="text" placeholder="City, neighborhood, or ZIP" class="search-input">
+<select class="search-select"><option>For Sale</option><option>For Rent</option></select>
+<button class="btn btn-primary">Search</button>
+</div>
+</div>
+</section>
+
+<div class="main">
+<aside class="filters">
+<h3>Filters</h3>
+<div class="filter-group">
+<label>Property Type</label>
+<select class="filter-select"><option>All Types</option><option>House</option><option>Apartment</option><option>Condo</option></select>
+</div>
+<div class="filter-group">
+<label>Price Range</label>
+<input type="text" placeholder="Min" class="filter-input">
+<input type="text" placeholder="Max" class="filter-input">
+</div>
+<div class="filter-group">
+<label>Bedrooms</label>
+<div class="btn-group">
+<button class="btn-option active">Any</button>
+<button class="btn-option">1+</button>
+<button class="btn-option">2+</button>
+<button class="btn-option">3+</button>
+<button class="btn-option">4+</button>
+</div>
+</div>
+<div class="filter-group">
+<label>Bathrooms</label>
+<div class="btn-group">
+<button class="btn-option active">Any</button>
+<button class="btn-option">1+</button>
+<button class="btn-option">2+</button>
+<button class="btn-option">3+</button>
+</div>
+</div>
+</aside>
+
+<main class="content">
+<div class="content-header">
+<h2>524 Properties in San Francisco</h2>
+<div class="view-toggle">
+<button class="view-btn active">Grid</button>
+<button class="view-btn">Map</button>
+</div>
+</div>
+
+<div class="properties">
+<article class="property-card">
+<div class="property-image" style="background:linear-gradient(135deg,#1E293B,#334155)"></div>
+<div class="property-badge">New</div>
+<button class="property-favorite">♥</button>
+<div class="property-content">
+<div class="property-price">$2,450,000</div>
+<h3 class="property-title">Modern Victorian in Noe Valley</h3>
+<div class="property-location">📍 2847 24th Street, SF</div>
+<div class="property-specs">
+<span>🛏️ 4 bd</span>
+<span>🚿 3 ba</span>
+<span>📏 2,800 sqft</span>
+</div>
+</div>
+</article>
+
+<article class="property-card">
+<div class="property-image" style="background:linear-gradient(135deg,#8B5CF6,#A78BFA)"></div>
+<button class="property-favorite">♥</button>
+<div class="property-content">
+<div class="property-price">$1,850,000</div>
+<h3 class="property-title">Luxury Condo with Bay Views</h3>
+<div class="property-location">📍 1200 Market St, SF</div>
+<div class="property-specs">
+<span>🛏️ 3 bd</span>
+<span>🚿 2 ba</span>
+<span>📏 1,950 sqft</span>
+</div>
+</div>
+</article>
+
+<article class="property-card">
+<div class="property-image" style="background:linear-gradient(135deg,#14B8A6,#06B6D4)"></div>
+<div class="property-badge">Price Drop</div>
+<button class="property-favorite">♥</button>
+<div class="property-content">
+<div class="property-price">$3,200,000</div>
+<h3 class="property-title">Historic Home in Pacific Heights</h3>
+<div class="property-location">📍 3350 Pacific Ave, SF</div>
+<div class="property-specs">
+<span>🛏️ 5 bd</span>
+<span>🚿 4 ba</span>
+<span>📏 3,500 sqft</span>
+</div>
+</div>
+</article>
+
+<article class="property-card">
+<div class="property-image" style="background:linear-gradient(135deg,#F59E0B,#F97316)"></div>
+<button class="property-favorite">♥</button>
+<div class="property-content">
+<div class="property-price">$1,125,000</div>
+<h3 class="property-title">Sunny Loft in Mission District</h3>
+<div class="property-location">📍 425 Valencia St, SF</div>
+<div class="property-specs">
+<span>🛏️ 2 bd</span>
+<span>🚿 2 ba</span>
+<span>📏 1,400 sqft</span>
+</div>
+</div>
+</article>
+
+<article class="property-card">
+<div class="property-image" style="background:linear-gradient(135deg,#EC4899,#F472B6)"></div>
+<button class="property-favorite">♥</button>
+<div class="property-content">
+<div class="property-price">$2,780,000</div>
+<h3 class="property-title">Contemporary Home in Cole Valley</h3>
+<div class="property-location">📍 145 Belvedere St, SF</div>
+<div class="property-specs">
+<span>🛏️ 4 bd</span>
+<span>🚿 3 ba</span>
+<span>📏 2,650 sqft</span>
+</div>
+</div>
+</article>
+
+<article class="property-card">
+<div class="property-image" style="background:linear-gradient(135deg,#3B82F6,#60A5FA)"></div>
+<div class="property-badge">Virtual Tour</div>
+<button class="property-favorite">♥</button>
+<div class="property-content">
+<div class="property-price">$4,950,000</div>
+<h3 class="property-title">Waterfront Estate in Marina</h3>
+<div class="property-location">📍 3301 Lyon St, SF</div>
+<div class="property-specs">
+<span>🛏️ 6 bd</span>
+<span>🚿 5 ba</span>
+<span>📏 4,800 sqft</span>
+</div>
+</div>
+</article>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
